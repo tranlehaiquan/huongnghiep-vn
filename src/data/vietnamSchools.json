@@ -794,13 +794,11 @@
         "code": "M4",
         "name": "CT TC Kinh doanh quốc tế",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "27.75",
+        "cutoffScore2024": "28.75",
         "note": ""
       },
       {
@@ -829,13 +827,11 @@
         "code": "M10",
         "name": "CT ĐHNNQT Kinh doanh sáng tạo và Công nghiệp văn hóa",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "24",
+        "cutoffScore2024": "25",
         "note": ""
       },
       {
@@ -980,6 +976,17 @@
         "code": "M34",
         "name": "CT ĐHNNQT Luật Kinh tế và kinh doanh số",
         "blocks": [
+          "A00"
+        ],
+        "years": 4,
+        "tuitionPerYear": 28000000,
+        "cutoffScore2024": "25",
+        "note": ""
+      },
+      {
+        "code": "M36",
+        "name": "CT TH Luật dân sự và tố tụng dân sự",
+        "blocks": [
           "A01",
           "D01",
           "D07"
@@ -987,17 +994,6 @@
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "24",
-        "note": ""
-      },
-      {
-        "code": "M36",
-        "name": "CT TH Luật dân sự và tố tụng dân sự",
-        "blocks": [
-          "A00"
-        ],
-        "years": 4,
-        "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25",
         "note": ""
       },
       {
@@ -1051,22 +1047,26 @@
         "code": "M42",
         "name": "CT ĐHPTQT Kinh tế chính trị quốc tế",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25",
+        "cutoffScore2024": "24",
         "note": ""
       },
       {
         "code": "M44",
         "name": "CT ĐHNNQT Quản trị khách sạn",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25",
+        "cutoffScore2024": "24",
         "note": ""
       },
       {
@@ -1152,13 +1152,11 @@
         "code": "M58",
         "name": "CT TC Kế toán - Kiểm toán (Cơ sở HCM)",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25.85",
+        "cutoffScore2024": "26.85",
         "note": ""
       },
       {
@@ -1285,31 +1283,18 @@
         "code": "M233",
         "name": "CT TT Quản trị kinh doanh",
         "blocks": [
+          "A00",
           "A01",
-          "D01",
-          "D07"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "26.75",
-        "note": "28"
+        "note": ""
       },
       {
         "code": "M235",
         "name": "CT CLC Quản trị kinh doanh",
-        "blocks": [
-          "A01",
-          "D01",
-          "D07"
-        ],
-        "years": 4,
-        "tuitionPerYear": 28000000,
-        "cutoffScore2024": "26.6",
-        "note": "27.88"
-      },
-      {
-        "code": "M239",
-        "name": "CT TT Tài chính - Ngân hàng",
         "blocks": [
           "A00",
           "A01",
@@ -1317,8 +1302,21 @@
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "28.7",
+        "cutoffScore2024": "26.6",
         "note": ""
+      },
+      {
+        "code": "M239",
+        "name": "CT TT Tài chính - Ngân hàng",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07"
+        ],
+        "years": 4,
+        "tuitionPerYear": 28000000,
+        "cutoffScore2024": "28.7",
+        "note": "29.71"
       },
       {
         "code": "M241",
@@ -1337,27 +1335,27 @@
         "code": "M249",
         "name": "CT CLC Kinh tế đối ngoại (Cơ sở HCM)",
         "blocks": [
+          "A00",
           "A01",
-          "D01",
-          "D07"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "27.9",
-        "note": "28.94"
+        "note": ""
       },
       {
         "code": "M255",
         "name": "CT CLC Quản trị kinh doanh (Cơ sở HCM)",
         "blocks": [
+          "A00",
           "A01",
-          "D01",
-          "D07"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "26.8",
-        "note": "28.04"
+        "note": ""
       },
       {
         "code": "M257",
@@ -9089,15 +9087,11 @@
         "code": "M1",
         "name": "Luật Kiểm Sát (GT: Nam, miền Bắc)",
         "blocks": [
-          "D01",
-          "A01",
-          "D07",
-          "D09",
-          "D14"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.65",
+        "cutoffScore2024": "27.1",
         "note": ""
       },
       {
@@ -9119,11 +9113,15 @@
         "code": "M9",
         "name": "Luật",
         "blocks": [
-          "D15"
+          "D01",
+          "A01",
+          "D07",
+          "D09",
+          "D14"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.52",
+        "cutoffScore2024": "23.4",
         "note": ""
       },
       {
@@ -9449,11 +9447,11 @@
         "code": "M7",
         "name": "Chính trị học (Chuyên ngành Chính sách công)",
         "blocks": [
-          "C00"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "17",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
@@ -9483,23 +9481,22 @@
         "code": "M19",
         "name": "Thông tin - thư viện, chuyên ngành Quản trị thông tin thuộc ngành thông tin - thư viện",
         "blocks": [
-          "A01",
-          "D01"
+          "C20"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "15",
+        "cutoffScore2024": "18",
         "note": ""
       },
       {
         "code": "M22",
         "name": "Lưu trữ học (Chuyên ngành Văn thư - Lưu trữ)",
         "blocks": [
-          "D01"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "15",
+        "cutoffScore2024": "17",
         "note": ""
       },
       {
@@ -9626,11 +9623,11 @@
         "code": "M5",
         "name": "Luật (Thí sinh miền Nam)",
         "blocks": [
-          "A00"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.97",
+        "cutoffScore2024": "20.67",
         "note": ""
       }
     ],
@@ -13047,22 +13044,11 @@
         "code": "M7",
         "name": "Truyền thông quốc tế",
         "blocks": [
-          "A00",
-          "A01",
-          "D01",
-          "D03",
-          "D04",
-          "D06",
-          "D07",
-          "D09",
-          "D10",
-          "D14",
-          "D15",
-          "DD2"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "26",
+        "cutoffScore2024": "27.5",
         "note": ""
       },
       {
@@ -13598,23 +13584,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -13645,12 +13630,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -13669,11 +13653,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -13775,11 +13760,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -14917,23 +14902,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -14964,12 +14948,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -14988,11 +14971,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -15094,11 +15078,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -15620,13 +15604,11 @@
         "code": "M4",
         "name": "CT TC Kinh doanh quốc tế",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "27.75",
+        "cutoffScore2024": "28.75",
         "note": ""
       },
       {
@@ -15655,13 +15637,11 @@
         "code": "M10",
         "name": "CT ĐHNNQT Kinh doanh sáng tạo và Công nghiệp văn hóa",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "24",
+        "cutoffScore2024": "25",
         "note": ""
       },
       {
@@ -15806,6 +15786,17 @@
         "code": "M34",
         "name": "CT ĐHNNQT Luật Kinh tế và kinh doanh số",
         "blocks": [
+          "A00"
+        ],
+        "years": 4,
+        "tuitionPerYear": 28000000,
+        "cutoffScore2024": "25",
+        "note": ""
+      },
+      {
+        "code": "M36",
+        "name": "CT TH Luật dân sự và tố tụng dân sự",
+        "blocks": [
           "A01",
           "D01",
           "D07"
@@ -15813,17 +15804,6 @@
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "24",
-        "note": ""
-      },
-      {
-        "code": "M36",
-        "name": "CT TH Luật dân sự và tố tụng dân sự",
-        "blocks": [
-          "A00"
-        ],
-        "years": 4,
-        "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25",
         "note": ""
       },
       {
@@ -15877,22 +15857,26 @@
         "code": "M42",
         "name": "CT ĐHPTQT Kinh tế chính trị quốc tế",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25",
+        "cutoffScore2024": "24",
         "note": ""
       },
       {
         "code": "M44",
         "name": "CT ĐHNNQT Quản trị khách sạn",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25",
+        "cutoffScore2024": "24",
         "note": ""
       },
       {
@@ -15978,13 +15962,11 @@
         "code": "M58",
         "name": "CT TC Kế toán - Kiểm toán (Cơ sở HCM)",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "25.85",
+        "cutoffScore2024": "26.85",
         "note": ""
       },
       {
@@ -16111,31 +16093,18 @@
         "code": "M233",
         "name": "CT TT Quản trị kinh doanh",
         "blocks": [
+          "A00",
           "A01",
-          "D01",
-          "D07"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "26.75",
-        "note": "28"
+        "note": ""
       },
       {
         "code": "M235",
         "name": "CT CLC Quản trị kinh doanh",
-        "blocks": [
-          "A01",
-          "D01",
-          "D07"
-        ],
-        "years": 4,
-        "tuitionPerYear": 28000000,
-        "cutoffScore2024": "26.6",
-        "note": "27.88"
-      },
-      {
-        "code": "M239",
-        "name": "CT TT Tài chính - Ngân hàng",
         "blocks": [
           "A00",
           "A01",
@@ -16143,8 +16112,21 @@
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
-        "cutoffScore2024": "28.7",
+        "cutoffScore2024": "26.6",
         "note": ""
+      },
+      {
+        "code": "M239",
+        "name": "CT TT Tài chính - Ngân hàng",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07"
+        ],
+        "years": 4,
+        "tuitionPerYear": 28000000,
+        "cutoffScore2024": "28.7",
+        "note": "29.71"
       },
       {
         "code": "M241",
@@ -16163,27 +16145,27 @@
         "code": "M249",
         "name": "CT CLC Kinh tế đối ngoại (Cơ sở HCM)",
         "blocks": [
+          "A00",
           "A01",
-          "D01",
-          "D07"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "27.9",
-        "note": "28.94"
+        "note": ""
       },
       {
         "code": "M255",
         "name": "CT CLC Quản trị kinh doanh (Cơ sở HCM)",
         "blocks": [
+          "A00",
           "A01",
-          "D01",
-          "D07"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 28000000,
         "cutoffScore2024": "26.8",
-        "note": "28.04"
+        "note": ""
       },
       {
         "code": "M257",
@@ -17210,23 +17192,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -17257,12 +17238,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -17281,11 +17261,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -17387,11 +17368,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -18560,20 +18541,6 @@
       },
       {
         "code": "M7",
-        "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 100)",
-        "blocks": [
-          "A01",
-          "D01",
-          "X26",
-          "D07"
-        ],
-        "years": 4,
-        "tuitionPerYear": 29000000,
-        "cutoffScore2024": "85.5",
-        "note": ""
-      },
-      {
-        "code": "M8",
         "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 30)",
         "blocks": [
           "A01",
@@ -18584,6 +18551,20 @@
         "years": 4,
         "tuitionPerYear": 29000000,
         "cutoffScore2024": "25.65",
+        "note": ""
+      },
+      {
+        "code": "M8",
+        "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 100)",
+        "blocks": [
+          "A01",
+          "D01",
+          "X26",
+          "D07"
+        ],
+        "years": 4,
+        "tuitionPerYear": 29000000,
+        "cutoffScore2024": "85.5",
         "note": ""
       },
       {
@@ -18834,22 +18815,6 @@
       },
       {
         "code": "M25",
-        "name": "Trí tuệ nhân tạo(Thang điểm 100)",
-        "blocks": [
-          "A00",
-          "A01",
-          "D01",
-          "D07",
-          "X06",
-          "X26"
-        ],
-        "years": 4,
-        "tuitionPerYear": 29000000,
-        "cutoffScore2024": "100",
-        "note": ""
-      },
-      {
-        "code": "M26",
         "name": "Trí tuệ nhân tạo(Thang điểm 30)",
         "blocks": [
           "A00",
@@ -18865,8 +18830,8 @@
         "note": ""
       },
       {
-        "code": "M27",
-        "name": "Công nghệ Thông tin(Thang điểm 100)",
+        "code": "M26",
+        "name": "Trí tuệ nhân tạo(Thang điểm 100)",
         "blocks": [
           "A00",
           "A01",
@@ -18877,11 +18842,11 @@
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "84.2",
+        "cutoffScore2024": "100",
         "note": ""
       },
       {
-        "code": "M28",
+        "code": "M27",
         "name": "Công nghệ Thông tin(Thang điểm 30)",
         "blocks": [
           "A00",
@@ -18897,24 +18862,23 @@
         "note": ""
       },
       {
-        "code": "M29",
-        "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 30)",
+        "code": "M28",
+        "name": "Công nghệ Thông tin(Thang điểm 100)",
         "blocks": [
           "A00",
           "A01",
           "D01",
-          "D06",
           "D07",
           "X06",
           "X26"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "24",
+        "cutoffScore2024": "84.2",
         "note": ""
       },
       {
-        "code": "M30",
+        "code": "M29",
         "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 100)",
         "blocks": [
           "A00",
@@ -18931,23 +18895,24 @@
         "note": ""
       },
       {
-        "code": "M31",
-        "name": "An toàn thông tin(Thang điểm 30)",
+        "code": "M30",
+        "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 30)",
         "blocks": [
           "A00",
           "A01",
           "D01",
+          "D06",
           "D07",
           "X06",
           "X26"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "26.61",
+        "cutoffScore2024": "24",
         "note": ""
       },
       {
-        "code": "M32",
+        "code": "M31",
         "name": "An toàn thông tin(Thang điểm 100)",
         "blocks": [
           "A00",
@@ -18960,6 +18925,22 @@
         "years": 4,
         "tuitionPerYear": 29000000,
         "cutoffScore2024": "88.7",
+        "note": ""
+      },
+      {
+        "code": "M32",
+        "name": "An toàn thông tin(Thang điểm 30)",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01",
+          "D07",
+          "X06",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 29000000,
+        "cutoffScore2024": "26.61",
         "note": ""
       },
       {
@@ -19084,23 +19065,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -19131,12 +19111,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -19155,11 +19134,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -19261,11 +19241,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -21780,23 +21760,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -21827,12 +21806,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -21851,11 +21829,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -21957,11 +21936,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -22008,23 +21987,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -22055,12 +22033,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -22079,11 +22056,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -22185,11 +22163,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -22874,23 +22852,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -22921,12 +22898,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -22945,11 +22921,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -23051,11 +23028,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -23102,23 +23079,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -23149,12 +23125,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -23173,11 +23148,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -23279,11 +23255,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -24032,23 +24008,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -24079,12 +24054,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -24103,11 +24077,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -24209,11 +24184,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -24979,23 +24954,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -25026,12 +25000,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -25050,11 +25023,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -25156,11 +25130,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -25895,23 +25869,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -25942,12 +25915,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -25966,11 +25938,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -26072,11 +26045,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -27798,11 +27771,11 @@
         "code": "M29",
         "name": "Sư phạm Khoa học tự nhiên (đào tạo giáo viên THCS)",
         "blocks": [
-          "A00"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "26.71",
+        "cutoffScore2024": "26.52",
         "note": ""
       },
       {
@@ -27875,13 +27848,11 @@
         "code": "M41",
         "name": "Quốc tế học",
         "blocks": [
-          "D01",
-          "(Văn",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.06",
+        "cutoffScore2024": "23.28",
         "note": ""
       },
       {
@@ -27901,13 +27872,11 @@
         "code": "M47",
         "name": "Thông tin - Thư viện",
         "blocks": [
-          "C00",
-          "(Văn",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.06",
+        "cutoffScore2024": "24.04",
         "note": ""
       },
       {
@@ -27951,48 +27920,46 @@
         "code": "M68",
         "name": "Tài chính - Ngân hàng",
         "blocks": [
-          "A01"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.55",
+        "cutoffScore2024": "22.13",
         "note": ""
       },
       {
         "code": "M74",
         "name": "Kế toán",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.39",
+        "cutoffScore2024": "23.1",
         "note": ""
       },
       {
         "code": "M80",
         "name": "Kế toán (Chương trình đào tạo chất lượng cao)",
         "blocks": [
-          "D01",
-          "(Toán",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.92",
+        "cutoffScore2024": "21.14",
         "note": ""
       },
       {
         "code": "M86",
         "name": "Kiểm toán",
         "blocks": [
-          "D01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.7",
+        "cutoffScore2024": "23.49",
         "note": ""
       },
       {
@@ -28010,24 +27977,24 @@
         "code": "M94",
         "name": "Luật",
         "blocks": [
-          "D01",
-          "(Văn",
-          "2 môn bất kì)"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.84",
+        "cutoffScore2024": "22.08",
         "note": ""
       },
       {
         "code": "M97",
         "name": "Khoa học môi trường",
         "blocks": [
-          "A01"
+          "B00",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.16",
+        "cutoffScore2024": "22.44",
         "note": ""
       },
       {
@@ -28060,26 +28027,30 @@
         "code": "M115",
         "name": "Kỹ thuật phần mềm",
         "blocks": [
-          "A00"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.47",
+        "cutoffScore2024": "22.06",
         "note": ""
       },
       {
         "code": "M121",
         "name": "Tri tuệ nhân tạo",
         "blocks": [
-          "B00"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.81",
+        "cutoffScore2024": "23.11",
         "note": ""
       },
       {
-        "code": "M123",
+        "code": "M125",
         "name": "Trí tuệ nhân tạo",
         "blocks": [
           "A01"
@@ -28093,11 +28064,11 @@
         "code": "M127",
         "name": "Công nghệ thông tin",
         "blocks": [
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.48",
+        "cutoffScore2024": "21.1",
         "note": ""
       },
       {
@@ -28117,81 +28088,81 @@
         "code": "M139",
         "name": "Công nghệ kỹ thuật điện, điện tử",
         "blocks": [
-          "A01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.48",
+        "cutoffScore2024": "23.84",
         "note": ""
       },
       {
         "code": "M145",
         "name": "Công nghệ kỹ thuật điện tử - viễn thông",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.91",
+        "cutoffScore2024": "23.62",
         "note": ""
       },
       {
         "code": "M151",
         "name": "Công nghệ kỹ thuật môi trường",
         "blocks": [
-          "A00"
+          "B00",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.8",
+        "cutoffScore2024": "22.09",
         "note": ""
       },
       {
         "code": "M157",
         "name": "Kỹ thuật điện",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.64",
+        "cutoffScore2024": "24.34",
         "note": ""
       },
       {
         "code": "M163",
         "name": "Kỹ thuật điện từ - viễn thông (Thiết kế vi mạch)",
         "blocks": [
-          "A01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "22.33",
         "note": ""
       },
       {
         "code": "M168",
         "name": "Du lịch",
         "blocks": [
-          "C01"
+          "D01",
+          "(Văn",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "24.58",
         "note": ""
       },
       {
         "code": "M171",
         "name": "Quản trị nhà hàng và dịch vụ ăn uống",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.39",
+        "cutoffScore2024": "23.1",
         "note": ""
       },
       {
@@ -30121,23 +30092,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -30168,12 +30138,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -30192,11 +30161,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -30298,11 +30268,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -30453,7 +30423,7 @@
       },
       {
         "code": "M7",
-        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\ntư tài chính; Tài chính số *)",
+        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\n\n\ntư tài chính; Tài chính số *)",
         "blocks": [
           "A00",
           "A01",
@@ -30601,7 +30571,7 @@
       },
       {
         "code": "M17",
-        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\ntoán *)",
+        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\n\n\ntoán *)",
         "blocks": [
           "A01",
           "D01",
@@ -30893,6 +30863,76 @@
       },
       {
         "code": "M36",
+        "name": "Hải quan và Logistics (Theo định hướng FIATA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.25",
+        "note": ""
+      },
+      {
+        "code": "M37",
+        "name": "Phân tích tài chính (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16",
+        "note": ""
+      },
+      {
+        "code": "M38",
+        "name": "Tài chính doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.5",
+        "note": ""
+      },
+      {
+        "code": "M39",
+        "name": "Kế toán doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "18.5",
+        "note": ""
+      },
+      {
+        "code": "M40",
+        "name": "Kiểm toán (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16.5",
+        "note": ""
+      },
+      {
+        "code": "M41",
         "name": "Tài chính - Ngân hàng (CTĐT Tài chính doanh nghiệp; Ngân hàng) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -30908,7 +30948,7 @@
         "note": ""
       },
       {
-        "code": "M37",
+        "code": "M42",
         "name": "Kế toán (CTĐT Kế toán doanh nghiệp, Kế toán công) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -30924,7 +30964,7 @@
         "note": ""
       },
       {
-        "code": "M38",
+        "code": "M43",
         "name": "Quản trị kinh doanh CTĐT Quản trị doanh nghiệp; Quản trị kinh doanh du lịch) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -30940,7 +30980,7 @@
         "note": ""
       },
       {
-        "code": "M39",
+        "code": "M44",
         "name": "Công nghệ thương mại điện tử (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -30956,7 +30996,7 @@
         "note": ""
       },
       {
-        "code": "M40",
+        "code": "M45",
         "name": "Quản lý kinh tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -30972,7 +31012,7 @@
         "note": ""
       },
       {
-        "code": "M41",
+        "code": "M46",
         "name": "Kiểm toán (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -30988,7 +31028,7 @@
         "note": ""
       },
       {
-        "code": "M42",
+        "code": "M47",
         "name": "Marketing (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -31004,7 +31044,7 @@
         "note": ""
       },
       {
-        "code": "M43",
+        "code": "M48",
         "name": "Thương mại quốc tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -31023,7 +31063,7 @@
     "source": "github-ads-final",
     "lat": 21.0796876,
     "lng": 105.7796405,
-    "majorsCount": 43
+    "majorsCount": 48
   },
   {
     "id": "GH_67_ĐAI_HOC_THUONG_MAI",
@@ -32554,7 +32594,7 @@
       },
       {
         "code": "M7",
-        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\ntư tài chính; Tài chính số *)",
+        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\n\n\ntư tài chính; Tài chính số *)",
         "blocks": [
           "A00",
           "A01",
@@ -32702,7 +32742,7 @@
       },
       {
         "code": "M17",
-        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\ntoán *)",
+        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\n\n\ntoán *)",
         "blocks": [
           "A01",
           "D01",
@@ -32994,6 +33034,76 @@
       },
       {
         "code": "M36",
+        "name": "Hải quan và Logistics (Theo định hướng FIATA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.25",
+        "note": ""
+      },
+      {
+        "code": "M37",
+        "name": "Phân tích tài chính (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16",
+        "note": ""
+      },
+      {
+        "code": "M38",
+        "name": "Tài chính doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.5",
+        "note": ""
+      },
+      {
+        "code": "M39",
+        "name": "Kế toán doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "18.5",
+        "note": ""
+      },
+      {
+        "code": "M40",
+        "name": "Kiểm toán (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16.5",
+        "note": ""
+      },
+      {
+        "code": "M41",
         "name": "Tài chính - Ngân hàng (CTĐT Tài chính doanh nghiệp; Ngân hàng) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33009,7 +33119,7 @@
         "note": ""
       },
       {
-        "code": "M37",
+        "code": "M42",
         "name": "Kế toán (CTĐT Kế toán doanh nghiệp, Kế toán công) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33025,7 +33135,7 @@
         "note": ""
       },
       {
-        "code": "M38",
+        "code": "M43",
         "name": "Quản trị kinh doanh CTĐT Quản trị doanh nghiệp; Quản trị kinh doanh du lịch) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33041,7 +33151,7 @@
         "note": ""
       },
       {
-        "code": "M39",
+        "code": "M44",
         "name": "Công nghệ thương mại điện tử (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33057,7 +33167,7 @@
         "note": ""
       },
       {
-        "code": "M40",
+        "code": "M45",
         "name": "Quản lý kinh tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33073,7 +33183,7 @@
         "note": ""
       },
       {
-        "code": "M41",
+        "code": "M46",
         "name": "Kiểm toán (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33089,7 +33199,7 @@
         "note": ""
       },
       {
-        "code": "M42",
+        "code": "M47",
         "name": "Marketing (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33105,7 +33215,7 @@
         "note": ""
       },
       {
-        "code": "M43",
+        "code": "M48",
         "name": "Thương mại quốc tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -33124,7 +33234,7 @@
     "source": "github-ads-final",
     "lat": 10.7514426,
     "lng": 106.7203918,
-    "majorsCount": 43
+    "majorsCount": 48
   },
   {
     "id": "GH_71_HOC_VIEN_CAN_BO_TPHC",
@@ -33284,13 +33394,11 @@
         "code": "M2",
         "name": "Kế toán",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.83",
+        "cutoffScore2024": "26.33",
         "note": "Môn chính: Toán"
       },
       {
@@ -33364,13 +33472,11 @@
         "code": "M12",
         "name": "Ngân hàng",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.62",
+        "cutoffScore2024": "26.12",
         "note": "Môn chính: Toán"
       },
       {
@@ -33431,13 +33537,11 @@
         "code": "M20",
         "name": "Ngân hàng Tài chính - Đại học West of England (UWE), Anh (Cấp song bằng)",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.2",
+        "cutoffScore2024": "20.7",
         "note": "Môn chính: Toán"
       },
       {
@@ -33485,11 +33589,13 @@
         "code": "M26",
         "name": "Quản trị kinh doanh (Liên kết với ĐH CityU, Hoa kỳ. Cấp song bằng)",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.7",
+        "cutoffScore2024": "20.2",
         "note": "Môn chính: Toán"
       },
       {
@@ -33510,13 +33616,11 @@
         "code": "M29",
         "name": "Marketing",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.56",
+        "cutoffScore2024": "26.06",
         "note": "Môn chính: Toán"
       },
       {
@@ -39151,13 +39255,11 @@
         "code": "M2",
         "name": "Kế toán",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.83",
+        "cutoffScore2024": "26.33",
         "note": "Môn chính: Toán"
       },
       {
@@ -39231,13 +39333,11 @@
         "code": "M12",
         "name": "Ngân hàng",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.62",
+        "cutoffScore2024": "26.12",
         "note": "Môn chính: Toán"
       },
       {
@@ -39298,13 +39398,11 @@
         "code": "M20",
         "name": "Ngân hàng Tài chính - Đại học West of England (UWE), Anh (Cấp song bằng)",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.2",
+        "cutoffScore2024": "20.7",
         "note": "Môn chính: Toán"
       },
       {
@@ -39352,11 +39450,13 @@
         "code": "M26",
         "name": "Quản trị kinh doanh (Liên kết với ĐH CityU, Hoa kỳ. Cấp song bằng)",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.7",
+        "cutoffScore2024": "20.2",
         "note": "Môn chính: Toán"
       },
       {
@@ -39377,13 +39477,11 @@
         "code": "M29",
         "name": "Marketing",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.56",
+        "cutoffScore2024": "26.06",
         "note": "Môn chính: Toán"
       },
       {
@@ -44651,7 +44749,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.1",
+        "cutoffScore2024": "23.6",
         "note": ""
       }
     ],
@@ -49700,7 +49798,7 @@
       },
       {
         "code": "M7",
-        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\ntư tài chính; Tài chính số *)",
+        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\n\n\ntư tài chính; Tài chính số *)",
         "blocks": [
           "A00",
           "A01",
@@ -49848,7 +49946,7 @@
       },
       {
         "code": "M17",
-        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\ntoán *)",
+        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\n\n\ntoán *)",
         "blocks": [
           "A01",
           "D01",
@@ -50140,6 +50238,76 @@
       },
       {
         "code": "M36",
+        "name": "Hải quan và Logistics (Theo định hướng FIATA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.25",
+        "note": ""
+      },
+      {
+        "code": "M37",
+        "name": "Phân tích tài chính (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16",
+        "note": ""
+      },
+      {
+        "code": "M38",
+        "name": "Tài chính doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.5",
+        "note": ""
+      },
+      {
+        "code": "M39",
+        "name": "Kế toán doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "18.5",
+        "note": ""
+      },
+      {
+        "code": "M40",
+        "name": "Kiểm toán (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16.5",
+        "note": ""
+      },
+      {
+        "code": "M41",
         "name": "Tài chính - Ngân hàng (CTĐT Tài chính doanh nghiệp; Ngân hàng) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50155,7 +50323,7 @@
         "note": ""
       },
       {
-        "code": "M37",
+        "code": "M42",
         "name": "Kế toán (CTĐT Kế toán doanh nghiệp, Kế toán công) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50171,7 +50339,7 @@
         "note": ""
       },
       {
-        "code": "M38",
+        "code": "M43",
         "name": "Quản trị kinh doanh CTĐT Quản trị doanh nghiệp; Quản trị kinh doanh du lịch) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50187,7 +50355,7 @@
         "note": ""
       },
       {
-        "code": "M39",
+        "code": "M44",
         "name": "Công nghệ thương mại điện tử (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50203,7 +50371,7 @@
         "note": ""
       },
       {
-        "code": "M40",
+        "code": "M45",
         "name": "Quản lý kinh tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50219,7 +50387,7 @@
         "note": ""
       },
       {
-        "code": "M41",
+        "code": "M46",
         "name": "Kiểm toán (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50235,7 +50403,7 @@
         "note": ""
       },
       {
-        "code": "M42",
+        "code": "M47",
         "name": "Marketing (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50251,7 +50419,7 @@
         "note": ""
       },
       {
-        "code": "M43",
+        "code": "M48",
         "name": "Thương mại quốc tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -50270,7 +50438,7 @@
     "source": "github-ads-final",
     "lat": 10.7989905,
     "lng": 106.7068081,
-    "majorsCount": 43
+    "majorsCount": 48
   },
   {
     "id": "GH_103_HOC_VIEN_PHU_NU_VIET",
@@ -50324,14 +50492,11 @@
         "code": "M7",
         "name": "Giới và Phát triển",
         "blocks": [
-          "C03",
-          "D09",
-          "D14",
-          "D15"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.35",
+        "cutoffScore2024": "21.85",
         "note": ""
       },
       {
@@ -50362,12 +50527,13 @@
         "code": "M14",
         "name": "Truyền thông xã hội",
         "blocks": [
-          "C00",
-          "D01"
+          "C03",
+          "D14",
+          "D15"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.1",
+        "cutoffScore2024": "24.6",
         "note": ""
       },
       {
@@ -50425,11 +50591,12 @@
         "code": "M25",
         "name": "Luật kinh tế",
         "blocks": [
-          "C00"
+          "A00",
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.5",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -50460,34 +50627,36 @@
         "code": "M32",
         "name": "Công tác xã hội",
         "blocks": [
-          "C00"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "24",
+        "cutoffScore2024": "25",
         "note": ""
       },
       {
         "code": "M35",
         "name": "Phát triển và quản lý dịch vụ xã hội",
         "blocks": [
-          "D01"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.25",
+        "cutoffScore2024": "20.25",
         "note": ""
       },
       {
         "code": "M41",
         "name": "Quản trị dịch vụ du lịch và lữ hành",
         "blocks": [
-          "A00",
-          "D01"
+          "A01",
+          "C03",
+          "D14",
+          "D15"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.17",
+        "cutoffScore2024": "24.67",
         "note": ""
       }
     ],
@@ -53269,11 +53438,13 @@
         "code": "M3",
         "name": "Ngôn ngữ Trung Quốc",
         "blocks": [
-          "D15"
+          "D01",
+          "D04",
+          "D14"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.85",
+        "cutoffScore2024": "22.35",
         "note": ""
       },
       {
@@ -53348,12 +53519,13 @@
         "code": "M16",
         "name": "Quản trị kinh doanh",
         "blocks": [
-          "X01",
-          "X25"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "18.75",
         "note": ""
       },
       {
@@ -60008,23 +60180,22 @@
         "code": "M5",
         "name": "Y học dự phòng",
         "blocks": [
-          "A00",
-          "B00"
+          "B08"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "20.75",
+        "cutoffScore2024": "20",
         "note": ""
       },
       {
         "code": "M7",
         "name": "Y học cổ truyền",
         "blocks": [
-          "B08"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "22.45",
+        "cutoffScore2024": "23.63",
         "note": ""
       },
       {
@@ -60055,12 +60226,11 @@
         "code": "M14",
         "name": "Hóa dược",
         "blocks": [
-          "A00",
-          "B00"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "23.5",
         "note": ""
       },
       {
@@ -60079,11 +60249,12 @@
         "code": "M18",
         "name": "Điều dưỡng chuyên ngành gây mê hồi sức",
         "blocks": [
-          "D07"
+          "A00",
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "23",
         "note": ""
       },
       {
@@ -60185,11 +60356,11 @@
         "code": "M34",
         "name": "Công tác xã hội",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 50000000,
-        "cutoffScore2024": "18.25",
+        "cutoffScore2024": "19.75",
         "note": ""
       }
     ],
@@ -63572,7 +63743,7 @@
         "note": ""
       },
       {
-        "code": "M132",
+        "code": "M133",
         "name": "Kinh tế(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A01",
@@ -63586,7 +63757,7 @@
         "note": ""
       },
       {
-        "code": "M137",
+        "code": "M134",
         "name": "Kinh tế (Phân hiệu Đà Nẵng)(Xét kết hợp 1 môn thi THPT + 2 môn Học bạ)",
         "blocks": [
           "A01",
@@ -63602,7 +63773,7 @@
         "note": ""
       },
       {
-        "code": "M138",
+        "code": "M140",
         "name": "Kinh tế đầu tư(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A01",
@@ -63672,7 +63843,7 @@
         "note": ""
       },
       {
-        "code": "M158",
+        "code": "M160",
         "name": "Quản lý nhà nước(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "C00",
@@ -63686,7 +63857,7 @@
         "note": ""
       },
       {
-        "code": "M165",
+        "code": "M162",
         "name": "Quản trị kinh doanh(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A01",
@@ -63700,7 +63871,7 @@
         "note": ""
       },
       {
-        "code": "M167",
+        "code": "M166",
         "name": "Quản trị kinh doanh chất lượng cao(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A01",
@@ -63714,7 +63885,7 @@
         "note": ""
       },
       {
-        "code": "M170",
+        "code": "M171",
         "name": "Quản trị dịch vụ cao cấp(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A01",
@@ -63744,7 +63915,7 @@
         "note": ""
       },
       {
-        "code": "M178",
+        "code": "M180",
         "name": "Quản trị kinh doanh (Phân hiệu Đà Nẵng)(Xét kết hợp 1 môn thi THPT + 2 môn Học bạ)",
         "blocks": [
           "A01",
@@ -63790,7 +63961,7 @@
         "note": ""
       },
       {
-        "code": "M190",
+        "code": "M193",
         "name": "Tài chính - Ngân hàng(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A01",
@@ -63804,7 +63975,7 @@
         "note": ""
       },
       {
-        "code": "M195",
+        "code": "M194",
         "name": "Tài chính chất lượng cao(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A01",
@@ -63818,7 +63989,7 @@
         "note": ""
       },
       {
-        "code": "M198",
+        "code": "M199",
         "name": "Tài chính - Ngân hàng (Phân hiệu Đà Nẵng)(Xét kết hợp 1 môn thi THPT + 2 môn Học bạ)",
         "blocks": [
           "A01",
@@ -63834,7 +64005,7 @@
         "note": ""
       },
       {
-        "code": "M205",
+        "code": "M202",
         "name": "Kế toán(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A00",
@@ -63848,7 +64019,7 @@
         "note": ""
       },
       {
-        "code": "M209",
+        "code": "M206",
         "name": "Kế toán (Định hướng ACCA)(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A00",
@@ -63862,7 +64033,7 @@
         "note": ""
       },
       {
-        "code": "M210",
+        "code": "M211",
         "name": "Kế toán (Phân hiệu Bắc Ninh)(Xét kết hợp 1 môn thi THPT + 2 môn Học bạ)",
         "blocks": [
           "A01",
@@ -63878,7 +64049,7 @@
         "note": ""
       },
       {
-        "code": "M215",
+        "code": "M214",
         "name": "Kiểm toán(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A00",
@@ -63906,7 +64077,7 @@
         "note": ""
       },
       {
-        "code": "M222",
+        "code": "M223",
         "name": "Khoa học dữ liệu(Xét kết hợp 2 môn thi THPT + 1 môn Học bạ )",
         "blocks": [
           "A00",
@@ -64424,15 +64595,12 @@
         "code": "M1",
         "name": "Ngôn ngữ Anh (04 chuyên ngành: Biên - phiên dịch; Tiếng Anh du lịch; Giảng dạy Tiếng Anh; Song ngữ Anh -Trung)",
         "blocks": [
-          "Toán",
-          "Văn",
-          "Anh",
-          "Sử"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.67",
-        "note": ""
+        "cutoffScore2024": "24.61",
+        "note": "Tiếng Anh hệ số 2"
       },
       {
         "code": "M5",
@@ -64449,22 +64617,22 @@
         "code": "M9",
         "name": "Kinh tế (02 chuyên ngành: Kinh tế thủy sản; Quản lý kinh tế)",
         "blocks": [
-          "X02"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.03",
+        "cutoffScore2024": "22",
         "note": "Toán hệ số 2"
       },
       {
         "code": "M13",
         "name": "Kinh tế phát triển",
         "blocks": [
-          "D01"
+          "X01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.5",
+        "cutoffScore2024": "19.71",
         "note": "Toán hệ số 2"
       },
       {
@@ -64482,11 +64650,11 @@
         "code": "M21",
         "name": "Quản trị kinh doanh (Chương trình đặc biệt)",
         "blocks": [
-          "X01"
+          "X02"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.18",
+        "cutoffScore2024": "24.88",
         "note": "Toán hệ số 2"
       },
       {
@@ -64548,33 +64716,33 @@
         "code": "M45",
         "name": "Kế toán (Chương trình đặc biệt)",
         "blocks": [
-          "D01"
+          "X01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23",
+        "cutoffScore2024": "19.99",
         "note": "Toán hệ số 2"
       },
       {
         "code": "M49",
         "name": "Kiểm toán",
         "blocks": [
-          "D01"
+          "X01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23",
+        "cutoffScore2024": "19.99",
         "note": "Toán hệ số 2"
       },
       {
         "code": "M53",
         "name": "Hệ thống thông tin quản lý",
         "blocks": [
-          "X02"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.1",
+        "cutoffScore2024": "21",
         "note": "Toán hệ số 2"
       },
       {
@@ -64595,11 +64763,11 @@
           "Toán",
           "Văn",
           "Anh",
-          "Sinh"
+          "Hóa"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.46",
+        "cutoffScore2024": "20.93",
         "note": ""
       },
       {
@@ -64631,11 +64799,11 @@
         "code": "M78",
         "name": "Công nghệ thông tin",
         "blocks": [
-          "C01"
+          "X02"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.39",
+        "cutoffScore2024": "23.03",
         "note": "Toán hệ số 2"
       },
       {
@@ -64653,11 +64821,11 @@
         "code": "M86",
         "name": "Công nghệ thông tin Việt - Nhật",
         "blocks": [
-          "X02"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.03",
+        "cutoffScore2024": "22.39",
         "note": "Toán hệ số 2"
       },
       {
@@ -64678,36 +64846,33 @@
         "code": "M97",
         "name": "Kỹ thuật cơ khí (02 chuyên ngành: Kỹ thuật cơ khí; Thiết kế và chế tạo số)",
         "blocks": [
-          "X02"
+          "X03"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.1",
+        "cutoffScore2024": "22.99",
         "note": "Toán hệ số 2"
       },
       {
         "code": "M103",
         "name": "Cơ khí thủy sản thông minh (Chương trình Minh Phú - NTU)",
         "blocks": [
-          "Toán",
-          "Văn",
-          "Lí",
-          "Hóa"
+          "X03"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.93",
-        "note": ""
+        "cutoffScore2024": "22.12",
+        "note": "Toán hệ số 2"
       },
       {
         "code": "M109",
         "name": "Kỹ thuật cơ điện tử (02 chuyên ngành: Kỹ thuật cơ điện tử; Hệ thống nhúng và IoT)",
         "blocks": [
-          "C01"
+          "X02"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.39",
+        "cutoffScore2024": "23.03",
         "note": "Toán hệ số 2"
       },
       {
@@ -64728,12 +64893,15 @@
         "code": "M121",
         "name": "Kỹ thuật cơ điện lạnh (chương trình MP - NTU)",
         "blocks": [
-          "C01"
+          "Toán",
+          "Văn",
+          "Anh",
+          "Lí"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.46",
-        "note": "Toán hệ số 2"
+        "cutoffScore2024": "19.98",
+        "note": ""
       },
       {
         "code": "M127",
@@ -64764,11 +64932,11 @@
         "code": "M139",
         "name": "Kỹ thuật ô tô",
         "blocks": [
-          "C01"
+          "X02"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.39",
+        "cutoffScore2024": "23.03",
         "note": "Toán hệ số 2"
       },
       {
@@ -64789,15 +64957,12 @@
         "code": "M151",
         "name": "Kỹ thuật biển (Giàn khoan và Tuabin gió)",
         "blocks": [
-          "Toán",
-          "Văn",
-          "Lí",
-          "Hóa"
+          "X03"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.93",
-        "note": ""
+        "cutoffScore2024": "22.12",
+        "note": "Toán hệ số 2"
       },
       {
         "code": "M157",
@@ -64842,15 +65007,12 @@
         "code": "M176",
         "name": "Công nghệ thực phẩm (02 chuyên ngành: Công nghệ thực phẩm; Dinh dưỡng và ẩm thực)",
         "blocks": [
-          "Toán",
-          "Văn",
-          "Anh",
-          "Sinh"
+          "B03"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.94",
-        "note": ""
+        "cutoffScore2024": "21.42",
+        "note": "Toán hệ số 2"
       },
       {
         "code": "M182",
@@ -64887,27 +65049,16 @@
           "Toán",
           "Văn",
           "Anh",
-          "Sinh"
+          "Hóa"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.46",
+        "cutoffScore2024": "20.93",
         "note": ""
       },
       {
         "code": "M200",
         "name": "Đảm bảo chất lượng và an toàn thưc phẩm",
-        "blocks": [
-          "X03"
-        ],
-        "years": 4,
-        "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.12",
-        "note": "Toán hệ số 2"
-      },
-      {
-        "code": "M206",
-        "name": "Kỹ thuật xây dựng (02 chuyên ngành: Kỹ thuật xây dựng; Quản lý xây dựng)",
         "blocks": [
           "D01"
         ],
@@ -64915,6 +65066,20 @@
         "tuitionPerYear": 25000000,
         "cutoffScore2024": "20",
         "note": "Toán hệ số 2"
+      },
+      {
+        "code": "M206",
+        "name": "Kỹ thuật xây dựng (02 chuyên ngành: Kỹ thuật xây dựng; Quản lý xây dựng)",
+        "blocks": [
+          "Toán",
+          "Văn",
+          "Anh",
+          "Lí"
+        ],
+        "years": 4,
+        "tuitionPerYear": 25000000,
+        "cutoffScore2024": "19.98",
+        "note": ""
       },
       {
         "code": "M212",
@@ -64934,11 +65099,11 @@
         "code": "M218",
         "name": "Nuôi trồng thuỷ sản",
         "blocks": [
-          "C02"
+          "X03"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.41",
+        "cutoffScore2024": "22.12",
         "note": "Toán hệ số 2"
       },
       {
@@ -64959,22 +65124,22 @@
         "code": "M231",
         "name": "Khoa học thủy sản (02 chuyên ngành: Khoa học thủy sản, Khai thác thủy sản)",
         "blocks": [
-          "B03"
+          "C02"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.94",
+        "cutoffScore2024": "21.41",
         "note": "Toán hệ số 2"
       },
       {
         "code": "M237",
         "name": "Quản lý thuỷ sản",
         "blocks": [
-          "C02"
+          "X02"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.41",
+        "cutoffScore2024": "21.18",
         "note": "Toán hệ số 2"
       },
       {
@@ -64992,11 +65157,11 @@
         "code": "M248",
         "name": "Quản trị dịch vụ du lịch lữ hành (Chương trình đặc biệt)",
         "blocks": [
-          "C04"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "24.92",
+        "cutoffScore2024": "25",
         "note": ""
       },
       {
@@ -65014,11 +65179,11 @@
         "code": "M257",
         "name": "Quản trị khách sạn",
         "blocks": [
-          "D01"
+          "X01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25",
+        "cutoffScore2024": "20.36",
         "note": "Toán hệ số 2"
       },
       {
@@ -65047,12 +65212,15 @@
         "code": "M270",
         "name": "Khoa học hàng hải (02 chuyên ngành: Khoa học hàng hải; Quản lý hàng hải và Logistics)",
         "blocks": [
-          "X02"
+          "Toán",
+          "Văn",
+          "Anh",
+          "Lí"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.81",
-        "note": "Toán hệ số 2"
+        "cutoffScore2024": "24.89",
+        "note": ""
       }
     ],
     "source": "github-ads-final",
@@ -65389,14 +65557,13 @@
         "code": "M40",
         "name": "Giáo dục Mầm non",
         "blocks": [
-          "M00",
-          "M01",
-          "M02",
-          "M03"
+          "A00",
+          "A01",
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.41",
+        "cutoffScore2024": "24.5",
         "note": ""
       }
     ],
@@ -72791,16 +72958,11 @@
         "code": "M4",
         "name": "Sư phạm Tin học",
         "blocks": [
-          "A01",
-          "C01",
-          "X02",
-          "X06",
-          "X14",
-          "X26"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.43",
+        "cutoffScore2024": "23.18",
         "note": ""
       },
       {
@@ -73134,7 +73296,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 26000000,
-        "cutoffScore2024": "21.51",
+        "cutoffScore2024": "23.02",
         "note": ""
       },
       {
@@ -73145,7 +73307,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 26000000,
-        "cutoffScore2024": "20.4",
+        "cutoffScore2024": "22.05",
         "note": ""
       },
       {
@@ -73189,7 +73351,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 26000000,
-        "cutoffScore2024": "19.12",
+        "cutoffScore2024": "16.5",
         "note": ""
       }
     ],
@@ -75851,20 +76013,6 @@
       },
       {
         "code": "M7",
-        "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 100)",
-        "blocks": [
-          "A01",
-          "D01",
-          "X26",
-          "D07"
-        ],
-        "years": 4,
-        "tuitionPerYear": 29000000,
-        "cutoffScore2024": "85.5",
-        "note": ""
-      },
-      {
-        "code": "M8",
         "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 30)",
         "blocks": [
           "A01",
@@ -75875,6 +76023,20 @@
         "years": 4,
         "tuitionPerYear": 29000000,
         "cutoffScore2024": "25.65",
+        "note": ""
+      },
+      {
+        "code": "M8",
+        "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 100)",
+        "blocks": [
+          "A01",
+          "D01",
+          "X26",
+          "D07"
+        ],
+        "years": 4,
+        "tuitionPerYear": 29000000,
+        "cutoffScore2024": "85.5",
         "note": ""
       },
       {
@@ -76125,22 +76287,6 @@
       },
       {
         "code": "M25",
-        "name": "Trí tuệ nhân tạo(Thang điểm 100)",
-        "blocks": [
-          "A00",
-          "A01",
-          "D01",
-          "D07",
-          "X06",
-          "X26"
-        ],
-        "years": 4,
-        "tuitionPerYear": 29000000,
-        "cutoffScore2024": "100",
-        "note": ""
-      },
-      {
-        "code": "M26",
         "name": "Trí tuệ nhân tạo(Thang điểm 30)",
         "blocks": [
           "A00",
@@ -76156,8 +76302,8 @@
         "note": ""
       },
       {
-        "code": "M27",
-        "name": "Công nghệ Thông tin(Thang điểm 100)",
+        "code": "M26",
+        "name": "Trí tuệ nhân tạo(Thang điểm 100)",
         "blocks": [
           "A00",
           "A01",
@@ -76168,11 +76314,11 @@
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "84.2",
+        "cutoffScore2024": "100",
         "note": ""
       },
       {
-        "code": "M28",
+        "code": "M27",
         "name": "Công nghệ Thông tin(Thang điểm 30)",
         "blocks": [
           "A00",
@@ -76188,24 +76334,23 @@
         "note": ""
       },
       {
-        "code": "M29",
-        "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 30)",
+        "code": "M28",
+        "name": "Công nghệ Thông tin(Thang điểm 100)",
         "blocks": [
           "A00",
           "A01",
           "D01",
-          "D06",
           "D07",
           "X06",
           "X26"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "24",
+        "cutoffScore2024": "84.2",
         "note": ""
       },
       {
-        "code": "M30",
+        "code": "M29",
         "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 100)",
         "blocks": [
           "A00",
@@ -76222,23 +76367,24 @@
         "note": ""
       },
       {
-        "code": "M31",
-        "name": "An toàn thông tin(Thang điểm 30)",
+        "code": "M30",
+        "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 30)",
         "blocks": [
           "A00",
           "A01",
           "D01",
+          "D06",
           "D07",
           "X06",
           "X26"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "26.61",
+        "cutoffScore2024": "24",
         "note": ""
       },
       {
-        "code": "M32",
+        "code": "M31",
         "name": "An toàn thông tin(Thang điểm 100)",
         "blocks": [
           "A00",
@@ -76251,6 +76397,22 @@
         "years": 4,
         "tuitionPerYear": 29000000,
         "cutoffScore2024": "88.7",
+        "note": ""
+      },
+      {
+        "code": "M32",
+        "name": "An toàn thông tin(Thang điểm 30)",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01",
+          "D07",
+          "X06",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 29000000,
+        "cutoffScore2024": "26.61",
         "note": ""
       },
       {
@@ -80311,11 +80473,11 @@
         "code": "M29",
         "name": "Sư phạm Khoa học tự nhiên (đào tạo giáo viên THCS)",
         "blocks": [
-          "A00"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "26.71",
+        "cutoffScore2024": "26.52",
         "note": ""
       },
       {
@@ -80388,13 +80550,11 @@
         "code": "M41",
         "name": "Quốc tế học",
         "blocks": [
-          "D01",
-          "(Văn",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.06",
+        "cutoffScore2024": "23.28",
         "note": ""
       },
       {
@@ -80414,13 +80574,11 @@
         "code": "M47",
         "name": "Thông tin - Thư viện",
         "blocks": [
-          "C00",
-          "(Văn",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "22.06",
+        "cutoffScore2024": "24.04",
         "note": ""
       },
       {
@@ -80464,48 +80622,46 @@
         "code": "M68",
         "name": "Tài chính - Ngân hàng",
         "blocks": [
-          "A01"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "21.55",
+        "cutoffScore2024": "22.13",
         "note": ""
       },
       {
         "code": "M74",
         "name": "Kế toán",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.39",
+        "cutoffScore2024": "23.1",
         "note": ""
       },
       {
         "code": "M80",
         "name": "Kế toán (Chương trình đào tạo chất lượng cao)",
         "blocks": [
-          "D01",
-          "(Toán",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "20.92",
+        "cutoffScore2024": "21.14",
         "note": ""
       },
       {
         "code": "M86",
         "name": "Kiểm toán",
         "blocks": [
-          "D01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.7",
+        "cutoffScore2024": "23.49",
         "note": ""
       },
       {
@@ -80523,24 +80679,24 @@
         "code": "M94",
         "name": "Luật",
         "blocks": [
-          "D01",
-          "(Văn",
-          "2 môn bất kì)"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.84",
+        "cutoffScore2024": "22.08",
         "note": ""
       },
       {
         "code": "M97",
         "name": "Khoa học môi trường",
         "blocks": [
-          "A01"
+          "B00",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "21.16",
+        "cutoffScore2024": "22.44",
         "note": ""
       },
       {
@@ -80573,26 +80729,30 @@
         "code": "M115",
         "name": "Kỹ thuật phần mềm",
         "blocks": [
-          "A00"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "22.47",
+        "cutoffScore2024": "22.06",
         "note": ""
       },
       {
         "code": "M121",
         "name": "Tri tuệ nhân tạo",
         "blocks": [
-          "B00"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.81",
+        "cutoffScore2024": "23.11",
         "note": ""
       },
       {
-        "code": "M123",
+        "code": "M125",
         "name": "Trí tuệ nhân tạo",
         "blocks": [
           "A01"
@@ -80606,11 +80766,11 @@
         "code": "M127",
         "name": "Công nghệ thông tin",
         "blocks": [
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "20.48",
+        "cutoffScore2024": "21.1",
         "note": ""
       },
       {
@@ -80630,81 +80790,81 @@
         "code": "M139",
         "name": "Công nghệ kỹ thuật điện, điện tử",
         "blocks": [
-          "A01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.48",
+        "cutoffScore2024": "23.84",
         "note": ""
       },
       {
         "code": "M145",
         "name": "Công nghệ kỹ thuật điện tử - viễn thông",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.91",
+        "cutoffScore2024": "23.62",
         "note": ""
       },
       {
         "code": "M151",
         "name": "Công nghệ kỹ thuật môi trường",
         "blocks": [
-          "A00"
+          "B00",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "21.8",
+        "cutoffScore2024": "22.09",
         "note": ""
       },
       {
         "code": "M157",
         "name": "Kỹ thuật điện",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.64",
+        "cutoffScore2024": "24.34",
         "note": ""
       },
       {
         "code": "M163",
         "name": "Kỹ thuật điện từ - viễn thông (Thiết kế vi mạch)",
         "blocks": [
-          "A01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "22.33",
         "note": ""
       },
       {
         "code": "M168",
         "name": "Du lịch",
         "blocks": [
-          "C01"
+          "D01",
+          "(Văn",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "24.58",
         "note": ""
       },
       {
         "code": "M171",
         "name": "Quản trị nhà hàng và dịch vụ ăn uống",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "23.39",
+        "cutoffScore2024": "23.1",
         "note": ""
       },
       {
@@ -87519,7 +87679,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 20000000,
-        "cutoffScore2024": "18",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
@@ -87851,7 +88011,7 @@
       },
       {
         "code": "M7",
-        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\ntư tài chính; Tài chính số *)",
+        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\n\n\ntư tài chính; Tài chính số *)",
         "blocks": [
           "A00",
           "A01",
@@ -87999,7 +88159,7 @@
       },
       {
         "code": "M17",
-        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\ntoán *)",
+        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\n\n\ntoán *)",
         "blocks": [
           "A01",
           "D01",
@@ -88291,6 +88451,76 @@
       },
       {
         "code": "M36",
+        "name": "Hải quan và Logistics (Theo định hướng FIATA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.25",
+        "note": ""
+      },
+      {
+        "code": "M37",
+        "name": "Phân tích tài chính (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16",
+        "note": ""
+      },
+      {
+        "code": "M38",
+        "name": "Tài chính doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.5",
+        "note": ""
+      },
+      {
+        "code": "M39",
+        "name": "Kế toán doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "18.5",
+        "note": ""
+      },
+      {
+        "code": "M40",
+        "name": "Kiểm toán (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16.5",
+        "note": ""
+      },
+      {
+        "code": "M41",
         "name": "Tài chính - Ngân hàng (CTĐT Tài chính doanh nghiệp; Ngân hàng) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88306,7 +88536,7 @@
         "note": ""
       },
       {
-        "code": "M37",
+        "code": "M42",
         "name": "Kế toán (CTĐT Kế toán doanh nghiệp, Kế toán công) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88322,7 +88552,7 @@
         "note": ""
       },
       {
-        "code": "M38",
+        "code": "M43",
         "name": "Quản trị kinh doanh CTĐT Quản trị doanh nghiệp; Quản trị kinh doanh du lịch) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88338,7 +88568,7 @@
         "note": ""
       },
       {
-        "code": "M39",
+        "code": "M44",
         "name": "Công nghệ thương mại điện tử (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88354,7 +88584,7 @@
         "note": ""
       },
       {
-        "code": "M40",
+        "code": "M45",
         "name": "Quản lý kinh tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88370,7 +88600,7 @@
         "note": ""
       },
       {
-        "code": "M41",
+        "code": "M46",
         "name": "Kiểm toán (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88386,7 +88616,7 @@
         "note": ""
       },
       {
-        "code": "M42",
+        "code": "M47",
         "name": "Marketing (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88402,7 +88632,7 @@
         "note": ""
       },
       {
-        "code": "M43",
+        "code": "M48",
         "name": "Thương mại quốc tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -88421,7 +88651,7 @@
     "source": "github-ads-final",
     "lat": 21.1624056,
     "lng": 105.7570417,
-    "majorsCount": 43
+    "majorsCount": 48
   },
   {
     "id": "GH_167_ĐAI_HOC_CONG_NGHE_MI",
@@ -95846,11 +96076,11 @@
         "code": "M29",
         "name": "Sư phạm Khoa học tự nhiên (đào tạo giáo viên THCS)",
         "blocks": [
-          "A00"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "26.71",
+        "cutoffScore2024": "26.52",
         "note": ""
       },
       {
@@ -95923,13 +96153,11 @@
         "code": "M41",
         "name": "Quốc tế học",
         "blocks": [
-          "D01",
-          "(Văn",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.06",
+        "cutoffScore2024": "23.28",
         "note": ""
       },
       {
@@ -95949,13 +96177,11 @@
         "code": "M47",
         "name": "Thông tin - Thư viện",
         "blocks": [
-          "C00",
-          "(Văn",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.06",
+        "cutoffScore2024": "24.04",
         "note": ""
       },
       {
@@ -95999,48 +96225,46 @@
         "code": "M68",
         "name": "Tài chính - Ngân hàng",
         "blocks": [
-          "A01"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.55",
+        "cutoffScore2024": "22.13",
         "note": ""
       },
       {
         "code": "M74",
         "name": "Kế toán",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.39",
+        "cutoffScore2024": "23.1",
         "note": ""
       },
       {
         "code": "M80",
         "name": "Kế toán (Chương trình đào tạo chất lượng cao)",
         "blocks": [
-          "D01",
-          "(Toán",
-          "2 môn bất kì)"
+          "C01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.92",
+        "cutoffScore2024": "21.14",
         "note": ""
       },
       {
         "code": "M86",
         "name": "Kiểm toán",
         "blocks": [
-          "D01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.7",
+        "cutoffScore2024": "23.49",
         "note": ""
       },
       {
@@ -96058,24 +96282,24 @@
         "code": "M94",
         "name": "Luật",
         "blocks": [
-          "D01",
-          "(Văn",
-          "2 môn bất kì)"
+          "C00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.84",
+        "cutoffScore2024": "22.08",
         "note": ""
       },
       {
         "code": "M97",
         "name": "Khoa học môi trường",
         "blocks": [
-          "A01"
+          "B00",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.16",
+        "cutoffScore2024": "22.44",
         "note": ""
       },
       {
@@ -96108,26 +96332,30 @@
         "code": "M115",
         "name": "Kỹ thuật phần mềm",
         "blocks": [
-          "A00"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "22.47",
+        "cutoffScore2024": "22.06",
         "note": ""
       },
       {
         "code": "M121",
         "name": "Tri tuệ nhân tạo",
         "blocks": [
-          "B00"
+          "D01",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.81",
+        "cutoffScore2024": "23.11",
         "note": ""
       },
       {
-        "code": "M123",
+        "code": "M125",
         "name": "Trí tuệ nhân tạo",
         "blocks": [
           "A01"
@@ -96141,11 +96369,11 @@
         "code": "M127",
         "name": "Công nghệ thông tin",
         "blocks": [
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.48",
+        "cutoffScore2024": "21.1",
         "note": ""
       },
       {
@@ -96165,81 +96393,81 @@
         "code": "M139",
         "name": "Công nghệ kỹ thuật điện, điện tử",
         "blocks": [
-          "A01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.48",
+        "cutoffScore2024": "23.84",
         "note": ""
       },
       {
         "code": "M145",
         "name": "Công nghệ kỹ thuật điện tử - viễn thông",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.91",
+        "cutoffScore2024": "23.62",
         "note": ""
       },
       {
         "code": "M151",
         "name": "Công nghệ kỹ thuật môi trường",
         "blocks": [
-          "A00"
+          "B00",
+          "(Toán",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.8",
+        "cutoffScore2024": "22.09",
         "note": ""
       },
       {
         "code": "M157",
         "name": "Kỹ thuật điện",
         "blocks": [
-          "D01"
+          "B00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.64",
+        "cutoffScore2024": "24.34",
         "note": ""
       },
       {
         "code": "M163",
         "name": "Kỹ thuật điện từ - viễn thông (Thiết kế vi mạch)",
         "blocks": [
-          "A01",
-          "(Toán",
-          "2 môn bất kì)"
+          "D01"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "21.75",
+        "cutoffScore2024": "22.33",
         "note": ""
       },
       {
         "code": "M168",
         "name": "Du lịch",
         "blocks": [
-          "C01"
+          "D01",
+          "(Văn",
+          "2 môn bất kì)"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "24.8",
+        "cutoffScore2024": "24.58",
         "note": ""
       },
       {
         "code": "M171",
         "name": "Quản trị nhà hàng và dịch vụ ăn uống",
         "blocks": [
-          "B00"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "23.39",
+        "cutoffScore2024": "23.1",
         "note": ""
       },
       {
@@ -99422,20 +99650,6 @@
       },
       {
         "code": "M7",
-        "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 100)",
-        "blocks": [
-          "A01",
-          "D01",
-          "X26",
-          "D07"
-        ],
-        "years": 4,
-        "tuitionPerYear": 29000000,
-        "cutoffScore2024": "85.5",
-        "note": ""
-      },
-      {
-        "code": "M8",
         "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 30)",
         "blocks": [
           "A01",
@@ -99446,6 +99660,20 @@
         "years": 4,
         "tuitionPerYear": 29000000,
         "cutoffScore2024": "25.65",
+        "note": ""
+      },
+      {
+        "code": "M8",
+        "name": "Khoa học dữ liệu (Chương trình đào tạo bằng Tiếng Anh)(Thang điểm 100)",
+        "blocks": [
+          "A01",
+          "D01",
+          "X26",
+          "D07"
+        ],
+        "years": 4,
+        "tuitionPerYear": 29000000,
+        "cutoffScore2024": "85.5",
         "note": ""
       },
       {
@@ -99696,22 +99924,6 @@
       },
       {
         "code": "M25",
-        "name": "Trí tuệ nhân tạo(Thang điểm 100)",
-        "blocks": [
-          "A00",
-          "A01",
-          "D01",
-          "D07",
-          "X06",
-          "X26"
-        ],
-        "years": 4,
-        "tuitionPerYear": 29000000,
-        "cutoffScore2024": "100",
-        "note": ""
-      },
-      {
-        "code": "M26",
         "name": "Trí tuệ nhân tạo(Thang điểm 30)",
         "blocks": [
           "A00",
@@ -99727,8 +99939,8 @@
         "note": ""
       },
       {
-        "code": "M27",
-        "name": "Công nghệ Thông tin(Thang điểm 100)",
+        "code": "M26",
+        "name": "Trí tuệ nhân tạo(Thang điểm 100)",
         "blocks": [
           "A00",
           "A01",
@@ -99739,11 +99951,11 @@
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "84.2",
+        "cutoffScore2024": "100",
         "note": ""
       },
       {
-        "code": "M28",
+        "code": "M27",
         "name": "Công nghệ Thông tin(Thang điểm 30)",
         "blocks": [
           "A00",
@@ -99759,24 +99971,23 @@
         "note": ""
       },
       {
-        "code": "M29",
-        "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 30)",
+        "code": "M28",
+        "name": "Công nghệ Thông tin(Thang điểm 100)",
         "blocks": [
           "A00",
           "A01",
           "D01",
-          "D06",
           "D07",
           "X06",
           "X26"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "24",
+        "cutoffScore2024": "84.2",
         "note": ""
       },
       {
-        "code": "M30",
+        "code": "M29",
         "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 100)",
         "blocks": [
           "A00",
@@ -99793,23 +100004,24 @@
         "note": ""
       },
       {
-        "code": "M31",
-        "name": "An toàn thông tin(Thang điểm 30)",
+        "code": "M30",
+        "name": "Công nghệ Thông tin (Việt Nhật)(Thang điểm 30)",
         "blocks": [
           "A00",
           "A01",
           "D01",
+          "D06",
           "D07",
           "X06",
           "X26"
         ],
         "years": 4,
         "tuitionPerYear": 29000000,
-        "cutoffScore2024": "26.61",
+        "cutoffScore2024": "24",
         "note": ""
       },
       {
-        "code": "M32",
+        "code": "M31",
         "name": "An toàn thông tin(Thang điểm 100)",
         "blocks": [
           "A00",
@@ -99822,6 +100034,22 @@
         "years": 4,
         "tuitionPerYear": 29000000,
         "cutoffScore2024": "88.7",
+        "note": ""
+      },
+      {
+        "code": "M32",
+        "name": "An toàn thông tin(Thang điểm 30)",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01",
+          "D07",
+          "X06",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 29000000,
+        "cutoffScore2024": "26.61",
         "note": ""
       },
       {
@@ -102801,7 +103029,7 @@
       },
       {
         "code": "M7",
-        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\ntư tài chính; Tài chính số *)",
+        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\n\n\ntư tài chính; Tài chính số *)",
         "blocks": [
           "A00",
           "A01",
@@ -102949,7 +103177,7 @@
       },
       {
         "code": "M17",
-        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\ntoán *)",
+        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\n\n\ntoán *)",
         "blocks": [
           "A01",
           "D01",
@@ -103241,6 +103469,76 @@
       },
       {
         "code": "M36",
+        "name": "Hải quan và Logistics (Theo định hướng FIATA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.25",
+        "note": ""
+      },
+      {
+        "code": "M37",
+        "name": "Phân tích tài chính (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16",
+        "note": ""
+      },
+      {
+        "code": "M38",
+        "name": "Tài chính doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.5",
+        "note": ""
+      },
+      {
+        "code": "M39",
+        "name": "Kế toán doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "18.5",
+        "note": ""
+      },
+      {
+        "code": "M40",
+        "name": "Kiểm toán (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16.5",
+        "note": ""
+      },
+      {
+        "code": "M41",
         "name": "Tài chính - Ngân hàng (CTĐT Tài chính doanh nghiệp; Ngân hàng) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103256,7 +103554,7 @@
         "note": ""
       },
       {
-        "code": "M37",
+        "code": "M42",
         "name": "Kế toán (CTĐT Kế toán doanh nghiệp, Kế toán công) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103272,7 +103570,7 @@
         "note": ""
       },
       {
-        "code": "M38",
+        "code": "M43",
         "name": "Quản trị kinh doanh CTĐT Quản trị doanh nghiệp; Quản trị kinh doanh du lịch) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103288,7 +103586,7 @@
         "note": ""
       },
       {
-        "code": "M39",
+        "code": "M44",
         "name": "Công nghệ thương mại điện tử (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103304,7 +103602,7 @@
         "note": ""
       },
       {
-        "code": "M40",
+        "code": "M45",
         "name": "Quản lý kinh tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103320,7 +103618,7 @@
         "note": ""
       },
       {
-        "code": "M41",
+        "code": "M46",
         "name": "Kiểm toán (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103336,7 +103634,7 @@
         "note": ""
       },
       {
-        "code": "M42",
+        "code": "M47",
         "name": "Marketing (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103352,7 +103650,7 @@
         "note": ""
       },
       {
-        "code": "M43",
+        "code": "M48",
         "name": "Thương mại quốc tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103371,7 +103669,7 @@
     "source": "github-ads-final",
     "lat": 15.0922133,
     "lng": 108.824975,
-    "majorsCount": 43
+    "majorsCount": 48
   },
   {
     "id": "GH_192_ĐAI_HOC_TAI_CHINH_QU",
@@ -103471,7 +103769,7 @@
       },
       {
         "code": "M7",
-        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\ntư tài chính; Tài chính số *)",
+        "name": "Tài chính - Ngân hàng (CTĐT Thuế; Hải quan và nghiệp vụ ngoại thương; Tài chính quốc tế; Phân tích tài chính; Tài chính doanh nghiệp; Ngân hàng; Đầu\n\n\ntư tài chính; Tài chính số *)",
         "blocks": [
           "A00",
           "A01",
@@ -103619,7 +103917,7 @@
       },
       {
         "code": "M17",
-        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\ntoán *)",
+        "name": "Ngôn ngữ Anh (CTĐT Tiếng Anh tài chính kế toán; Tiếng Anh và tiếng Trung tài chính kế\n\n\ntoán *)",
         "blocks": [
           "A01",
           "D01",
@@ -103911,6 +104209,76 @@
       },
       {
         "code": "M36",
+        "name": "Hải quan và Logistics (Theo định hướng FIATA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.25",
+        "note": ""
+      },
+      {
+        "code": "M37",
+        "name": "Phân tích tài chính (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16",
+        "note": ""
+      },
+      {
+        "code": "M38",
+        "name": "Tài chính doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "17.5",
+        "note": ""
+      },
+      {
+        "code": "M39",
+        "name": "Kế toán doanh nghiệp (Theo định hướng ACCA) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "18.5",
+        "note": ""
+      },
+      {
+        "code": "M40",
+        "name": "Kiểm toán (Theo định hướng ICAEW CFAB) (CS HCM)",
+        "blocks": [
+          "A01",
+          "D01",
+          "D07",
+          "X26"
+        ],
+        "years": 4,
+        "tuitionPerYear": 26000000,
+        "cutoffScore2024": "16.5",
+        "note": ""
+      },
+      {
+        "code": "M41",
         "name": "Tài chính - Ngân hàng (CTĐT Tài chính doanh nghiệp; Ngân hàng) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103926,7 +104294,7 @@
         "note": ""
       },
       {
-        "code": "M37",
+        "code": "M42",
         "name": "Kế toán (CTĐT Kế toán doanh nghiệp, Kế toán công) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103942,7 +104310,7 @@
         "note": ""
       },
       {
-        "code": "M38",
+        "code": "M43",
         "name": "Quản trị kinh doanh CTĐT Quản trị doanh nghiệp; Quản trị kinh doanh du lịch) (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103958,7 +104326,7 @@
         "note": ""
       },
       {
-        "code": "M39",
+        "code": "M44",
         "name": "Công nghệ thương mại điện tử (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103974,7 +104342,7 @@
         "note": ""
       },
       {
-        "code": "M40",
+        "code": "M45",
         "name": "Quản lý kinh tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -103990,7 +104358,7 @@
         "note": ""
       },
       {
-        "code": "M41",
+        "code": "M46",
         "name": "Kiểm toán (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -104006,7 +104374,7 @@
         "note": ""
       },
       {
-        "code": "M42",
+        "code": "M47",
         "name": "Marketing (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -104022,7 +104390,7 @@
         "note": ""
       },
       {
-        "code": "M43",
+        "code": "M48",
         "name": "Thương mại quốc tế (CS Hưng Yên)",
         "blocks": [
           "A00",
@@ -104041,7 +104409,7 @@
     "source": "github-ads-final",
     "lat": 20.9801613,
     "lng": 105.9812175,
-    "majorsCount": 43
+    "majorsCount": 48
   },
   {
     "id": "GH_193_ĐAI_HOC_PHAN_THIET",
@@ -109292,84 +109660,141 @@
         "code": "M1",
         "name": "Ngôn ngữ Anh",
         "blocks": [
-          "D09",
+          "A01",
+          "B08",
           "D01",
+          "D07",
+          "D09",
           "D10",
+          "D11",
+          "D12",
+          "D13",
           "D14",
           "D15",
           "D66",
-          "D84"
+          "D84",
+          "X26",
+          "X27"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "14",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
         "code": "M2",
-        "name": "Quản trị Kinh doanh",
+        "name": "Quản trị kinh doanh; Quản trị kinh doanh định hướng Trà học",
         "blocks": [
+          "A00",
+          "A01",
+          "A09",
+          "A10",
+          "A11",
           "C00",
           "C01",
           "C02",
-          "C04",
           "C14",
           "D01",
-          "A00",
-          "A09",
           "D10",
-          "D15",
           "D14",
-          "A01"
+          "D15",
+          "X22",
+          "X55"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "13",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
         "code": "M3",
         "name": "Tài chính – Ngân hàng",
         "blocks": [
-          "C00",
-          "C01",
-          "C02",
-          "C04",
-          "C14",
-          "D01",
           "A00",
           "A01",
           "A09",
-          "D10"
+          "A10",
+          "A11",
+          "C00",
+          "C01",
+          "C02",
+          "C14",
+          "D01",
+          "D10",
+          "D14",
+          "D15",
+          "D84",
+          "X02",
+          "X06",
+          "X07",
+          "X10",
+          "X55"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "13",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
         "code": "M4",
-        "name": "Kế toán",
+        "name": "Công nghệ tài chính",
         "blocks": [
-          "C00",
-          "C01",
-          "C02",
-          "C04",
-          "C14",
-          "D01",
           "A00",
           "A01",
           "A09",
-          "D10"
+          "A10",
+          "A11",
+          "C00",
+          "C01",
+          "C02",
+          "C14",
+          "D01",
+          "D10",
+          "D14",
+          "D15",
+          "D84",
+          "X02",
+          "X06",
+          "X07",
+          "X10",
+          "X55"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "13",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
         "code": "M5",
-        "name": "Công nghệ thông tin",
+        "name": "Kế toán",
+        "blocks": [
+          "A00",
+          "A01",
+          "A09",
+          "A10",
+          "A11",
+          "C00",
+          "C01",
+          "C02",
+          "C14",
+          "D01",
+          "D10",
+          "D14",
+          "D15",
+          "X05",
+          "X06",
+          "X18",
+          "X19",
+          "X55"
+        ],
+        "years": 4,
+        "tuitionPerYear": 25000000,
+        "cutoffScore2024": "15",
+        "note": ""
+      },
+      {
+        "code": "M6",
+        "name": "Công nghệ thông tin; Công nghệ thông tin định hướng Trí tuệ nhân tạo",
         "blocks": [
           "A00",
           "A01",
@@ -109380,17 +109805,27 @@
           "C04",
           "D01",
           "X02",
-          "X03"
+          "X03",
+          "X06",
+          "X07",
+          "X22",
+          "X56",
+          "X57",
+          "X59",
+          "Y07",
+          "Y09",
+          "Y10"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "14",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
-        "code": "M6",
-        "name": "Công nghệ Kỹ thuật xây dựng",
+        "code": "M7",
+        "name": "Công nghệ kỹ thuật xây dựng",
         "blocks": [
+          "A00",
           "A01",
           "A04",
           "C01",
@@ -109398,115 +109833,159 @@
           "C04",
           "D01",
           "D10",
-          "D14",
+          "D11",
+          "X02",
+          "X05",
           "X06",
           "X07",
           "X22",
-          "X02",
-          "A00"
+          "X27",
+          "X56",
+          "X59",
+          "X60"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "13",
-        "note": ""
-      },
-      {
-        "code": "M7",
-        "name": "Điều dưỡng",
-        "blocks": [
-          "B00",
-          "B03",
-          "B08",
-          "C02",
-          "B04",
-          "A00",
-          "C08",
-          "D07",
-          "A02",
-          "C06",
-          "C05",
-          "D08",
-          "D13",
-          "D12",
-          "D01"
-        ],
-        "years": 4,
-        "tuitionPerYear": 25000000,
-        "cutoffScore2024": "17",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
         "code": "M8",
-        "name": "Y tế công cộng",
+        "name": "Điều dưỡng",
         "blocks": [
           "A00",
           "A02",
+          "A10",
+          "A11",
           "B00",
-          "B03",
+          "B01",
+          "B02 B03",
           "B04",
           "B08",
           "C02",
           "C05",
           "C06",
           "C08",
+          "C12",
+          "C16",
+          "C20",
           "D01",
+          "D07",
           "D08",
           "D12",
           "D13",
-          "D07"
+          "X11",
+          "X14",
+          "X15",
+          "X22",
+          "X67"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "14",
+        "cutoffScore2024": "18",
         "note": ""
       },
       {
         "code": "M9",
-        "name": "Quản trị dịch vụ Du lịch và Lữ hành",
+        "name": "Y tế công cộng",
         "blocks": [
-          "C00",
-          "C03",
-          "C04",
-          "C14",
-          "D01",
-          "D14",
-          "D15",
           "A00",
-          "A01",
-          "A09",
-          "D10"
+          "A02",
+          "A10",
+          "A11",
+          "B00",
+          "B01",
+          "B02 B03",
+          "B04",
+          "B08",
+          "C02",
+          "C05",
+          "C06",
+          "C08",
+          "C12",
+          "C16",
+          "C20",
+          "D01",
+          "D07",
+          "D08",
+          "D12",
+          "D13",
+          "X11",
+          "X14",
+          "X15",
+          "X22",
+          "X67"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "13",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
         "code": "M10",
-        "name": "Quản trị Khách sạn – Nhà hàng",
+        "name": "Quản trị dịch vụ du lịch và lữ hành",
         "blocks": [
-          "C00",
-          "C03",
-          "C04",
-          "C14",
-          "D01",
-          "D14",
-          "D15",
           "A00",
           "A01",
           "A09",
-          "D10"
+          "A11",
+          "C00",
+          "C03",
+          "C04",
+          "C08",
+          "C14",
+          "C12",
+          "C16",
+          "C20",
+          "D01",
+          "D10",
+          "D14",
+          "D15",
+          "X18",
+          "X19",
+          "X21",
+          "X22"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "13",
+        "cutoffScore2024": "15",
+        "note": ""
+      },
+      {
+        "code": "M11",
+        "name": "Quản trị Khách sạn – Nhà hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "A09",
+          "A11",
+          "C00",
+          "C03",
+          "C04",
+          "C08",
+          "C14",
+          "C12",
+          "C16",
+          "C20",
+          "D01",
+          "D10",
+          "D14",
+          "D15",
+          "X18",
+          "X19",
+          "X21",
+          "X22"
+        ],
+        "years": 4,
+        "tuitionPerYear": 25000000,
+        "cutoffScore2024": "15",
         "note": ""
       }
     ],
     "source": "github-ads-final",
     "lat": 21.0096842,
     "lng": 105.8261684,
-    "majorsCount": 10
+    "majorsCount": 11
   },
   {
     "id": "GH_202_ĐAI_HOC_CONG_NGHIEP_",
@@ -127225,7 +127704,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 20000000,
-        "cutoffScore2024": "18",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
@@ -127565,7 +128044,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.1",
+        "cutoffScore2024": "23.6",
         "note": ""
       }
     ],
@@ -136307,13 +136786,11 @@
         "code": "M2",
         "name": "Kế toán",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.83",
+        "cutoffScore2024": "26.33",
         "note": "Môn chính: Toán"
       },
       {
@@ -136387,13 +136864,11 @@
         "code": "M12",
         "name": "Ngân hàng",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.62",
+        "cutoffScore2024": "26.12",
         "note": "Môn chính: Toán"
       },
       {
@@ -136454,13 +136929,11 @@
         "code": "M20",
         "name": "Ngân hàng Tài chính - Đại học West of England (UWE), Anh (Cấp song bằng)",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.2",
+        "cutoffScore2024": "20.7",
         "note": "Môn chính: Toán"
       },
       {
@@ -136508,11 +136981,13 @@
         "code": "M26",
         "name": "Quản trị kinh doanh (Liên kết với ĐH CityU, Hoa kỳ. Cấp song bằng)",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.7",
+        "cutoffScore2024": "20.2",
         "note": "Môn chính: Toán"
       },
       {
@@ -136533,13 +137008,11 @@
         "code": "M29",
         "name": "Marketing",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.56",
+        "cutoffScore2024": "26.06",
         "note": "Môn chính: Toán"
       },
       {
@@ -136928,13 +137401,11 @@
         "code": "M2",
         "name": "Kế toán",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.83",
+        "cutoffScore2024": "26.33",
         "note": "Môn chính: Toán"
       },
       {
@@ -137008,13 +137479,11 @@
         "code": "M12",
         "name": "Ngân hàng",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.62",
+        "cutoffScore2024": "26.12",
         "note": "Môn chính: Toán"
       },
       {
@@ -137075,13 +137544,11 @@
         "code": "M20",
         "name": "Ngân hàng Tài chính - Đại học West of England (UWE), Anh (Cấp song bằng)",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.2",
+        "cutoffScore2024": "20.7",
         "note": "Môn chính: Toán"
       },
       {
@@ -137129,11 +137596,13 @@
         "code": "M26",
         "name": "Quản trị kinh doanh (Liên kết với ĐH CityU, Hoa kỳ. Cấp song bằng)",
         "blocks": [
-          "A00"
+          "A01",
+          "D01",
+          "D07"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "20.7",
+        "cutoffScore2024": "20.2",
         "note": "Môn chính: Toán"
       },
       {
@@ -137154,13 +137623,11 @@
         "code": "M29",
         "name": "Marketing",
         "blocks": [
-          "A01",
-          "D01",
-          "D07"
+          "A00"
         ],
         "years": 4,
         "tuitionPerYear": 25000000,
-        "cutoffScore2024": "25.56",
+        "cutoffScore2024": "26.06",
         "note": "Môn chính: Toán"
       },
       {
@@ -146444,7 +146911,7 @@
         ],
         "years": 4,
         "tuitionPerYear": 20000000,
-        "cutoffScore2024": "18",
+        "cutoffScore2024": "15",
         "note": ""
       },
       {
